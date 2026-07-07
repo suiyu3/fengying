@@ -1,0 +1,18 @@
+{
+  "language": "chinese",
+  "permissions": {
+    "allow": ["Bash(npx vite *)"]
+  },
+  // settings.json — 通过别名映射实现模型分级
+  "env": {
+    "ANTHROPIC_API_KEY": "sk-你的DeepSeek-API-Key",
+    "ANTHROPIC_BASE_URL": "https://api.deepseek.com/anthropic",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "deepseek-v4-flash",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "deepseek-v4-flash",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "deepseek-v4-pro",
+    "MAX_THINKING_TOKENS": "10000",
+    "CLAUDE_MAX_CONTEXT_WINDOW": "200000",
+    "CLAUDE_AUTOCOMPACT_PCT": "50",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  }
+}
